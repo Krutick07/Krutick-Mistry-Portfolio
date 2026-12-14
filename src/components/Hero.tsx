@@ -3,7 +3,7 @@ import { Github, Download } from 'lucide-react';
 import { motion } from 'framer-motion';
 import profile from '../components/assets/krutickProfile.png'
 import { Link as ScrollLink } from 'react-scroll';
-import resumepdf from '../components/assets/Krutick Mistry.pdf'
+import resumepdf from '../components/assets/Mistry Krutick.pdf'
 
 export const Hero = () => {
   return (
